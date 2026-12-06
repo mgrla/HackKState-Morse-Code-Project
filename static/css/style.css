@@ -1,0 +1,50 @@
+body
+{
+    /* Sets the background color, text color, font family, and removes default margin for the entire webpage */
+    /* MIGHT CHANGE IDK HOW THESE COLORS ARE GONNA LOOK */
+    background-color: #171421;
+    color: #e8ddfb;
+    font-family: Arial, sans-serif;
+    margin: 0;
+
+    .main-container 
+    {
+        min-height: 100vh; /*covers full hieght og browser */
+        display: flex;
+        flex-direction: column; /* stacks elements vertically */
+        justify-content: center;
+        align-items: center;
+        gap: 30px;
+    }
+
+    .welcome-section
+    { /*centers my heading and paragraph*/
+        text-align: center;
+        margin-bottom: 10px;
+    }
+
+    .welcome-section h1
+    {
+        font-size: 48px;
+        margin-bottom: 20px;
+    }
+
+    .welcome-section p
+    {
+        font-size: 18px;
+        margin-bottom: 20px;
+    }
+
+    .buttons-container
+    { /*centers my buttons*/
+        display: flex;
+        flex-direction: column;
+        gap: 15px;
+    }
+    
+    button 
+    {
+        padding: 15px 40px;
+        font-size: 20px;
+    }
+}
