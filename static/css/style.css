@@ -97,7 +97,7 @@ img /* da cat */
 .create-title
 {
     font-size: 55px;
-    margin-bottom: 20px;
+    margin-bottom: 0px;
 }
 
 .create-instructions
@@ -214,3 +214,85 @@ img /* da cat */
 }
 
 /* END OF POPUP DESIGN */
+
+
+/* LEARN PAGE DESIGN */
+
+.learn-options
+{
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    gap: 20px;
+    margin: 30px 0;
+}
+
+.learn-options button
+{
+    width: 200px;
+}
+
+/* STUDY LAYOUT DESIGN */
+.study-intro
+{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 100%;
+    gap: 0px;
+    margin-bottom: 5px;
+}
+
+.morse-chart
+{
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: flex-start;
+    gap: 30px;
+    width: 95%;
+    max-width: 1000px;
+    margin: 30px auto;
+}
+
+.morse-section
+{
+    flex: 1;
+    min-width: 0;
+}
+
+.morse-chart h2
+{
+    color: #a27ff5;
+    margin: 0 0 15px;
+    text-align: center;
+}
+
+.chart-grid /* this was half made with AI assistance I did not know how to do the grid in css*/
+{
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 10px;
+}
+
+.chart-grid p
+{
+    background-color: #211a30;
+    border: 1px solid #a27ff5;
+    border-radius: 10px;
+    padding: 10px;
+    margin: 0;
+    color: #e8ddfb;
+    text-align: center;
+    font-size: 18px;
+}
+
+.study-buttons
+{
+    display:flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    /*margin: 30px auto; */
+    margin-bottom: 40px;
+}

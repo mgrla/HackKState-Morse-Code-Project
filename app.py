@@ -74,8 +74,13 @@ def morseToEnglish(text):
     return ''.join(result).strip()
 
 
+@app.route('/learn')
+def learn():
+    return render_template('learn.html')
 
-
+@app.route('/study')
+def study():
+    return render_template('study.html')
 
 # do not put anythign after this or laptop will explode.
 

@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Study Morse Code - MorseCat</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+
+<body>
+    <div class="main-container">
+        <h1 class="create-title">Study Morse Code</h1>
+        <div class="study-intro">
+            <p>Welcome to the Study section!</p>
+            <p>Here, you can review Morse Code letters and numbers.</p>
+            <p>Take your time to review then try out our Quiz section!</p>
+            <div class="morse-chart">
+                <div class="morse-section">
+                    <h2>Alphabet:</h2>
+                    <div class="chart-grid">
+                        <p>A: .-</p>
+                        <p>B: -...</p>
+                        <p>C: -.-.</p>
+                        <p>D: -..</p>
+                        <p>E: .</p>
+                        <p>F: ..-.</p>
+                        <p>G: --.</p>
+                        <p>H: ....</p>
+                        <p>I: ..</p>
+                        <p>J: .---</p>
+                        <p>K: -.-</p>
+                        <p>L: .-..</p>
+                        <p>M: --</p>
+                        <p>N: -.</p>
+                        <p>O: ---</p>
+                        <p>P: .--.</p>
+                        <p>Q: --.-</p>
+                        <p>R: .-.</p>
+                        <p>S: ...</p>
+                        <p>T: -</p>
+                        <p>U: ..-</p>
+                        <p>V: ...-</p>
+                        <p>W: .--</p>
+                        <p>X: -..-</p>
+                        <p>Y: -.--</p>
+                        <p>Z: --..</p>
+                    </div>
+                </div>
+                <div class="morse-section">
+                    <h2>Numbers:</h2>
+                    <div class="chart-grid">
+                        <p>0: -----</p>
+                        <p>1: .----</p>
+                        <p>2: ..---</p>
+                        <p>3: ...--</p>
+                        <p>4: ....-</p>
+                        <p>5: .....</p>
+                        <p>6: -....</p>
+                        <p>7: --...</p>
+                        <p>8: ---..</p>
+                        <p>9: ----.</p>
+                    </div>
+                    <h2>Expressions:</h2>
+                    <div class="chart-grid">
+                        <p>(,): --..--</p>
+                        <p>(?): ..--..</p>
+                        <p>(.): .-.-.-</p>
+                        <p>(/): -..-.</p>
+                        <p>(L): -.--.</p>
+                        <p>(R): -.--.-</p>
+                    </div>
+                </div>
+                </div>
+            </div>
+        </div>
+        <div class="study-buttons">
+            <button onclick="window.location.href='/learn'">
+                Back to Learn
+            </button>
+            <button onclick="window.location.href='/'">
+                Back to Home
+            </button>
+        </div>
+    </div>
+</body>
+</html>

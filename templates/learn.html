@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Learn Morse Code - MorseCat</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+
+<body>
+    <div class="main-container">
+
+        <h1 class="create-title">Learn Morse Code</h1>
+
+        <p>Choose how you want to learn!</p>
+
+        <div class="learn-options">
+
+            <button onclick="window.location.href='/study'">
+                Study
+            </button>
+
+            <button onclick="window.location.href='/quiz'">
+                Quiz
+            </button>
+
+        </div>
+
+        <button onclick="window.location.href='/'">
+            Back to Home
+        </button>
+
+    </div>
+</body>
+</html>
