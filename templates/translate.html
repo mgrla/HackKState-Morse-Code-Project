@@ -50,5 +50,17 @@
         </button>
 
     </div>
+    {% if result %}
+    <div class="popup-over">
+        <div class="popup-box">
+            <h2>Translation Result</h2>
+            <p>MorseCat has translated your message:</p>
+            <div class="popup-result">
+                {{ result }}
+            </div>
+            <button onclick="window.location.href='/translate'">Close</button>
+        </div>
+    </div>
+    {% endif %}
 </body>
 </html>
