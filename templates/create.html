@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Create Morse Code - MorseCat</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+
+<body>
+    <div class="main-container">
+        <h1 class="create-title">Create Morse Code</h1>
+        <p class="create-instructions">
+            Hold/Tap the spacebar to create your code!
+            Hold for a dash, Tap for a dot.
+        </p>
+        <div class ="morse-display">
+            <p>Your Morse Code:</p>
+            <h2 id="morse-output"></h2>
+
+            <button>Reset</button>
+
+            <button onclick="window.location.href='/'">
+                Back to Home
+            </button>
+        </div>
+    </div>  
+</body>
+</html>
