@@ -6,45 +6,62 @@ body
     color: #e8ddfb;
     font-family: Arial, sans-serif;
     margin: 0;
+}
+.main-container 
+{
+    min-height: 100vh; /*covers full hieght og browser */
+    display: flex;
+    flex-direction: column; /* stacks elements vertically */
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+}
 
-    .main-container 
-    {
-        min-height: 100vh; /*covers full hieght og browser */
-        display: flex;
-        flex-direction: column; /* stacks elements vertically */
-        justify-content: center;
-        align-items: center;
-        gap: 30px;
-    }
+.welcome-section
+{ /*centers my heading and paragraph*/
+    text-align: center;
+    margin-bottom: 10px;
+}
 
-    .welcome-section
-    { /*centers my heading and paragraph*/
-        text-align: center;
-        margin-bottom: 10px;
-    }
+.welcome-section h1
+{
+    font-size: 48px;
+    margin-bottom: 20px;
+}
 
-    .welcome-section h1
-    {
-        font-size: 48px;
-        margin-bottom: 20px;
-    }
+.welcome-section p
+{
+    font-size: 18px;
+    margin-bottom: 20px;
+}
 
-    .welcome-section p
-    {
-        font-size: 18px;
-        margin-bottom: 20px;
-    }
-
-    .buttons-container
-    { /*centers my buttons*/
-        display: flex;
-        flex-direction: column;
-        gap: 15px;
-    }
+.buttons-container /*i like horizontal buttons so keep the s in buttons, if this causes problems, its SUPPOSED to be button-container*/
+{ /*centers my buttons*/
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
     
-    button 
-    {
-        padding: 15px 40px;
-        font-size: 20px;
-    }
+button 
+{
+    padding: 15px 40px;
+    font-size: 20px;
+    background-color: #a27ff5;
+    color: white;
+    border: none;
+    border-radius: 12px; /*rounds edges excellent*/
+    cursor: pointer;
+}
+
+button:hover 
+{
+    background-color: #6d3fd1; /*changes color when hovered over*/
+    transform: scale(1.05); /*makes the button bigger*/
+    transition: 0.2s;
+}
+
+img 
+{
+    width: 250px;
+    height: 250px;
 }
