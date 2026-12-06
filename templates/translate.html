@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Translate - MorseCat</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+
+<body>
+    <div class="main-container">
+
+        <h1 class="create-title">Translate Morse Code</h1>
+
+        <p>Choose which direction you want to translate:</p>
+
+        <div class="translate-options">
+            <form action="/translate" method="POST">
+                <button type="submit" name="direction" value="english">
+                    English to Morse Code
+                </button>
+            </form>
+            <form action="/translate" method="POST">
+                <button type="submit" name="direction" value="morse">
+                    Morse Code to English
+                </button>
+            </form>
+        </div>
+        <div class="translate-input">
+            {% if direction == 'english' %}
+                <h2>English to Morse Code</h2>
+                <form class="translate-input" action="/translate" method="POST">
+                    <input type="hidden" name="direction" value="english">
+                    <textarea name="text" placeholder="Enter English text here:" required></textarea>
+                    <button type="submit">Submit</button>
+                </form>
+            {% elif direction == 'morse' %}
+                <h2>Morse Code to English</h2>
+                <form class="translate-input" action="/translate" method="POST">
+                    <input type="hidden" name="direction" value="morse">
+                    <textarea name="text" placeholder="Enter Morse code here:" required></textarea>
+                    <button type="submit">Submit</button>
+                </form>
+
+            {% endif %}
+        </div>
+
+        <button onclick="window.location.href='/'">
+            Back to Home
+        </button>
+
+    </div>
+</body>
+</html>
